@@ -1,0 +1,275 @@
+.top{
+    text-align: end;
+    margin-right: 110px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+.top_cart{
+    text-decoration: none;
+    color: white;
+   font-size:110%;
+}
+.top_bg_clr{
+    background-color: rgb(17, 79, 17);
+}
+.nav_menus{
+    display: flex;
+    column-gap: 30px;
+    margin-left: 30px;
+    padding-top: 20px;
+}
+.nav_logo{
+    width: 70px;
+    height: 60px;
+    /* object-fit: cover;/ */
+    padding: 5px;
+    padding-bottom: 10px;
+}
+.nav{
+    display: flex;
+    margin-left: 90px;
+}
+.nav_menus_clr{
+    color: rgb(20, 105, 20);
+}
+.nav_search{
+    text-align: end;
+    margin-left: 600px;
+    display: flex;
+    column-gap: 10px;
+}
+.search{
+    height: 30px;
+}
+.search_btn{
+    height: 26px;
+    border-radius: 5px;
+    margin-right: 5px;
+}
+.carousel{
+    width: 100%;
+    height: 610px;
+    object-fit: cover;
+}
+.shoe_types_img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.img_posi{
+    position: relative;
+}
+.img_abs{
+    position: absolute;
+    top: 70%;
+    right: 40%;
+    text-align: center;
+}
+.img_abs2{
+    position: absolute;
+    top: 70%;
+    right: 30%;
+    text-align: center;
+}
+.shoe_types_button{
+    background-color: rgb(24, 86, 24);
+    color:rgb(255, 255, 255);
+}
+.shoe_types_name{
+    color: white;
+    font-weight: 700;
+}
+.banner_img{
+    margin-top: 40px;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+.banner_img_rela{
+    position: relative;
+}
+.banner_img_abs{
+    position: absolute;
+    bottom: 5%;
+    right: 3%;
+}
+.banner_img_btn{
+    background-color: rgb(22, 83, 22);
+    color: white;
+    padding: 10px;
+}
+.Shoe_img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.shoe_price_strike{
+    text-decoration: line-through;
+    /* color: rgb(162, 156, 156); */
+    color: red;
+}
+.shoe_price{
+    color: green;
+}
+.name_price{
+    text-align: center;
+}
+.shoe_price_flex{
+    display: flex;
+    column-gap: 10px;
+    margin-left: 50px;
+}
+.mens_womens_vdo{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 5px;
+    padding: 10px;
+}
+.mens_womens_img_rela{
+    position: relative;
+}
+.mens_womens_img_abs{
+    position: absolute;
+    bottom: 10%;
+    left: 6%;
+}
+.men_women_text{
+    color: white;
+    font-weight: 600;
+    font-family:'Times New Roman', Times, serif;
+}
+.mens_womens_button{
+    background-color: rgb(34, 87, 34);
+    color: white;
+    padding: 5px;
+}
+.products_img{
+    width: 100%;
+    border-radius: 15px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+}
+.prod_name{ 
+    font-style: oblique;
+    font-weight: 600;
+    padding-left: 20px;
+} 
+.prod_text{
+    /* text-decoration: none; */
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 100;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.prod_women{
+    color: red;
+}
+.prod_men{
+    color: rgb(21, 99, 21);
+}
+.belt_banner{
+    width: 100%;
+    height: 400px;
+    margin-top: 40px;
+}
+.more_prod_img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.more_prod_rela{
+    position: relative;
+}
+.more_prod_abs{
+    position: absolute;
+    bottom: 5%;
+    text-align: center;
+    right: 45%;
+}
+.more_prod_rela2{
+    position: relative;
+}
+.more_prod_abs2{
+    position: absolute;
+    bottom: 5%;
+    text-align: center;
+    right: 35%;
+}
+.more_prod_text_clr{
+    color: white;
+    font-weight: 700;
+}
+.more_prod_btn{
+    background-color: rgb(30, 98, 30);
+    color: white;
+}
+.about_para{
+    text-align: justify;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+.about_img{
+    width: 100%;
+    height: 303px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.submit_btn{
+    border-radius: 4px;
+}
+.form_inputs{
+    height: 30px;
+    width: 200px;
+    border-radius: 4px;
+}
+.foot_list{
+    list-style: none;
+}
+.foot_tit{
+    margin-left: 30px;
+}
+.foot{
+    background-color: rgb(17, 79, 17);
+    color: white;
+    margin-top: 10px;
+}
+.foot_row{
+    padding-top: 40px;
+    padding-bottom: 10px;
+    margin-left: 40px;
+}
+.copy{
+    display: flex;
+    column-gap: 40px;
+    justify-content:flex-start;
+  }
+  .cop{
+    margin-top: 10px;
+    margin-left: 5px;
+    margin-right: 5px;
+  }
+  .flex{
+    display: flex;
+  }
+  .copy_rights{
+    padding-left: 320px;
+  }
+  .icons_list{
+    display: flex;
+    column-gap: 60px;
+    list-style: none;
+  }
+  .form{
+    background-color: rgb(22, 112, 22);
+    color: white;
+  }
+  .form_row{
+    padding: 30px;
+  }
